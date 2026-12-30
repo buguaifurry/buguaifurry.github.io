@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 560" role="img" aria-label="雾港来信：月夜港口提灯的雪狼">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061735"/><stop offset=".5" stop-color="#123C86"/><stop offset="1" stop-color="#7DC2FF"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D69C2"/><stop offset=".35" stop-color="#113A79"/><stop offset="1" stop-color="#071C42"/></linearGradient>
+    <radialGradient id="moon"><stop offset="0" stop-color="#F4FBFF"/><stop offset=".7" stop-color="#D7ECFF"/><stop offset="1" stop-color="#A9D4FF"/></radialGradient>
+    <radialGradient id="lamp"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".95"/><stop offset=".45" stop-color="#FFD681" stop-opacity=".32"/><stop offset="1" stop-color="#FFD681" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF2BC" stop-opacity=".42"/><stop offset="1" stop-color="#FFF2BC" stop-opacity="0"/></linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F4F9F"/><stop offset="1" stop-color="#0A214C"/></linearGradient>
+    <linearGradient id="tail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#76B9FF"/><stop offset="1" stop-color="#2B65CE"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="440" height="560" fill="url(#sky)"/>
+  <g fill="#FFFFFF"><circle cx="44" cy="76" r="2.2" opacity=".8"/><circle cx="112" cy="42" r="1.6" opacity=".6"/><circle cx="174" cy="92" r="2.4" opacity=".7"/><circle cx="246" cy="54" r="1.8" opacity=".6"/><circle cx="384" cy="188" r="2" opacity=".65"/><circle cx="64" cy="186" r="1.5" opacity=".45"/><circle cx="146" cy="138" r="1.8" opacity=".5"/></g>
+  <path d="M84 104 Q86.24 109.76 92 112 Q86.24 114.24 84 120 Q81.76 114.24 76 112 Q81.76 109.76 84 104Z" fill="#FFFFFF" opacity="0.85"/><path d="M220 116 Q221.68 120.32 226 122 Q221.68 123.68 220 128 Q218.32 123.68 214 122 Q218.32 120.32 220 116Z" fill="#FFFFFF" opacity="0.7"/><path d="M408 69 Q409.96 74.04 415 76 Q409.96 77.96 408 83 Q406.04 77.96 401 76 Q406.04 74.04 408 69Z" fill="#FFFFFF" opacity="0.8"/><path d="M286 27 Q287.4 30.6 291 32 Q287.4 33.4 286 37 Q284.6 33.4 281 32 Q284.6 30.6 286 27Z" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="326" cy="102" r="96" fill="#CFE8FF" opacity=".17" filter="url(#blur)"/>
+  <circle cx="326" cy="102" r="46" fill="url(#moon)"/>
+  <g fill="#9BC5F2" opacity=".32"><circle cx="312" cy="90" r="8"/><circle cx="340" cy="116" r="11"/><circle cx="344" cy="80" r="4"/><circle cx="307" cy="122" r="4.5"/></g>
+  <path d="M0 212 C80 184 136 216 206 194 C272 174 328 204 440 176 L440 340 L0 340Z" fill="#BFE2FF" opacity=".18"/>
+  <path d="M0 270 C70 250 144 274 214 256 C300 236 366 262 440 244 L440 350 L0 350Z" fill="#D3EBFF" opacity=".16"/>
+  <!-- 灯塔 -->
+  <polygon points="370,206 440,126 440,306" fill="url(#beam)"/>
+  <circle cx="373" cy="208" r="70" fill="#FFE5A0" opacity=".18" filter="url(#blur)"/>
+  <path d="M356 390 L361 236 L383 236 L392 390Z" fill="#EAF5FF"/>
+  <path d="M360 278 L386 278 L388 308 L358 308Z" fill="#2C64CF"/><path d="M358 338 L390 338 L391 368 L356 368Z" fill="#2C64CF"/>
+  <rect x="355" y="222" width="34" height="16" rx="5" fill="#183B79"/><rect x="363" y="200" width="18" height="24" rx="4" fill="#FFE08A"/>
+  <path d="M356 200 L372 178 L388 200Z" fill="#122E63"/><rect x="370" y="172" width="4" height="14" rx="2" fill="#D8EBFF"/>
+  <rect x="349" y="234" width="46" height="5" rx="2.5" fill="#0C2552"/>
+  <path d="M352 392 C352 406 340 418 316 430 L440 438 L440 392Z" fill="#071A3B" opacity=".72"/>
+  <!-- 远岸房屋 -->
+  <g fill="#0B2652"><rect x="20" y="338" width="58" height="40"/><path d="M14 338 L49 314 L84 338Z" fill="#173B78"/><rect x="86" y="324" width="48" height="52"/><path d="M80 324 L110 302 L140 324Z" fill="#1B4387"/><rect x="146" y="344" width="42" height="34"/></g>
+  <g fill="#FFE08A"><rect x="34" y="350" width="9" height="12" rx="2"/><rect x="51" y="350" width="9" height="12" rx="2"/><rect x="102" y="338" width="8" height="11" rx="2"/><rect x="116" y="338" width="8" height="11" rx="2" opacity=".6"/><rect x="162" y="354" width="8" height="8" rx="2"/></g>
+  <!-- 海面 -->
+  <rect x="0" y="372" width="440" height="188" fill="url(#sea)"/>
+  <g fill="none" stroke="#B8DFFF" stroke-linecap="round"><path d="M22 392 Q52 386 84 392 T146 392" stroke-width="3" opacity=".28"/><path d="M230 402 Q262 395 294 402 T360 402" stroke-width="3" opacity=".24"/><path d="M20 438 Q58 430 98 438 T178 438" stroke-width="4" opacity=".2"/><path d="M322 430 Q360 422 400 430 T440 428" stroke-width="3" opacity=".25"/><path d="M64 484 Q118 474 172 484 T278 484" stroke-width="4" opacity=".16"/></g>
+  <g fill="#FFE08A" opacity=".5"><rect x="312" y="396" width="42" height="5" rx="2.5"/><rect x="320" y="410" width="26" height="5" rx="2.5"/><rect x="325" y="425" width="14" height="4" rx="2"/><rect x="367" y="444" width="26" height="4" rx="2" opacity=".55"/></g>
+  <g fill="#CFE9FF" opacity=".35"><rect x="64" y="378" width="22" height="3" rx="1.5"/><rect x="118" y="382" width="34" height="3" rx="1.5"/><rect x="198" y="374" width="18" height="3" rx="1.5"/></g>
+  <!-- 邮轮与飞鸟 -->
+  <g fill="#0A2450"><path d="M70 360 L146 360 L136 374 L80 374Z"/><rect x="94" y="342" width="36" height="18" rx="2"/><rect x="108" y="328" width="8" height="16"/><path d="M112 328 L112 310 L136 322 L112 326Z" fill="#2457AF"/></g>
+  <g fill="#FFE08A"><rect x="100" y="347" width="6" height="6" rx="1"/><rect x="112" y="347" width="6" height="6" rx="1"/><rect x="122" y="353" width="4" height="4"/></g>
+  <g fill="none" stroke="#D6ECFF" stroke-width="2.5" stroke-linecap="round" opacity=".7"><path d="M254 152 Q262 144 270 152 Q278 144 286 152"/><path d="M232 170 Q238 164 244 170 Q250 164 256 170"/></g>
+  <!-- 码头 -->
+  <path d="M0 470 L440 448 L440 470 L0 498Z" fill="#0B2148"/>
+  <path d="M0 470 L440 448" stroke="#5FA6F7" stroke-width="3" opacity=".45"/>
+  <g stroke="#0A1A38" stroke-width="8"><path d="M28 492 L28 560"/><path d="M118 484 L118 560"/><path d="M214 476 L214 560"/><path d="M360 468 L360 560"/></g>
+  <!-- 提灯的雪狼 -->
+  <ellipse cx="168" cy="548" rx="108" ry="18" fill="#05132C" opacity=".55"/>
+  <path d="M252 528 C310 510 354 522 376 548 C336 552 292 550 250 542Z" fill="url(#tail)"/>
+  <path d="M350 528 C360 532 370 540 376 548 C360 550 346 549 334 547 C342 542 348 534 350 528Z" fill="#EAF6FF"/>
+  <path d="M90 560 C86 500 106 464 146 448 C190 460 222 498 226 560Z" fill="url(#coat)"/>
+  <path d="M112 560 C110 512 122 480 146 464" fill="none" stroke="#71B7FF" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  <!-- 手臂与提灯 -->
+  <path d="M187 478 C210 480 230 498 238 518 C230 528 214 526 202 516 C192 506 186 494 187 478Z" fill="#1B4A9A"/>
+  <path d="M232 512 Q248 520 254 530" fill="none" stroke="#C7E4FF" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="260" cy="504" r="64" fill="url(#lamp)"/>
+  <path d="M252 518 L252 484 Q252 476 260 476 Q268 476 268 484 L268 518" fill="none" stroke="#0A214C" stroke-width="4"/>
+  <rect x="244" y="510" width="32" height="40" rx="8" fill="#E9F6FF" stroke="#173E84" stroke-width="3"/>
+  <rect x="251" y="517" width="18" height="25" rx="5" fill="#FFE08A"/>
+  <circle cx="260" cy="530" r="6" fill="#FFF6D4"/><circle cx="260" cy="530" r="22" fill="#FFE08A" opacity=".22"/>
+  <!-- 头部 -->
+  <path d="M113 416 L102 362 Q101 350 112 356 L146 384Z" fill="#163E86"/>
+  <path d="M186 410 L208 360 Q214 350 220 360 L226 410Z" fill="#10316B"/>
+  <path d="M116 402 L109 371 L128 388Z" fill="#7FBFFF" opacity=".55"/><path d="M199 401 L212 369 L217 401Z" fill="#5C9BFF" opacity=".45"/>
+  <ellipse cx="169" cy="420" rx="49" ry="45" fill="#173F88"/>
+  <path d="M126 410 C126 390 142 376 166 374" fill="none" stroke="#A9D8FF" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M148 456 C140 470 128 476 114 478 C126 462 132 450 138 438Z" fill="#8CC5FF" opacity=".75"/>
+  <path d="M190 448 C196 462 206 472 216 480 C206 464 202 450 198 438Z" fill="#173F88"/>
+  <!-- 围巾 -->
+  <path d="M124 452 C144 464 182 464 208 450 L214 474 C190 490 146 490 118 474Z" fill="#4D92F8"/>
+  <path d="M130 460 C150 470 180 470 202 460" fill="none" stroke="#B6DEFF" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <path d="M202 478 L224 482 L218 532 L196 526Z" fill="#3E82EC"/>
+  <path d="M204 491 L221 494 M201 505 L218 508 M199 518 L216 521" stroke="#AFD9FF" stroke-width="3.5" stroke-linecap="round" opacity=".7"/>
+  <path d="M200 464 Q201.68 468.32 206 470 Q201.68 471.68 200 476 Q198.32 471.68 194 470 Q198.32 468.32 200 464Z" fill="#FFF2BF" opacity="0.9"/><path d="M282 461 Q283.4 464.6 287 466 Q283.4 467.4 282 471 Q280.6 467.4 277 466 Q280.6 464.6 282 461Z" fill="#FFF2BF" opacity="0.85"/>
+  <g fill="#FFE08A" opacity=".7"><circle cx="306" cy="488" r="2.4"/><circle cx="318" cy="510" r="1.8"/><circle cx="294" cy="528" r="2"/></g>
+  <path d="M0 548 C90 536 180 552 270 544 C340 538 398 548 440 540 L440 560 L0 560Z" fill="#06152F" opacity=".42"/>
+</svg>

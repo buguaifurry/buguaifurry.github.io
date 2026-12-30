@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>浮岛茶话会 · 澜屿 LANPAW</title>
+  <meta name="description" content="澜屿 LANPAW 浮岛茶话会：分享设定、日常、约稿与活动，给帖子点赞、收藏、评论，也可以发布自己的新帖子，参与每周蓝白小投票。">
+  <meta name="theme-color" content="#2f6bf0">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/official-events.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body id="top" data-page="community">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-blob blob-a"></span>
+    <span class="ambient-blob blob-b"></span>
+    <span class="ambient-blob blob-c"></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="澜屿 LANPAW 首页">
+        <span class="brand-mark"><span data-icon="paw"></span></span>
+        <span class="brand-type"><strong>澜屿</strong><small>LANPAW</small></span>
+      </a>
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="archive.html" data-nav="archive">兽设馆</a>
+        <a href="gallery.html" data-nav="gallery">灵感画廊</a>
+        <a href="community.html" data-nav="community">浮岛茶话</a>
+        <a href="events.html" data-nav="events">兽展日历</a>
+        <a href="studio.html" data-nav="studio">爪爪工坊</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-search-open aria-label="搜索全站" title="搜索全站 (Ctrl + K)"><span data-icon="search"></span></button>
+        <button class="btn btn-primary btn-sm" type="button" data-join><span class="js-join-label">加入浮岛</span></button>
+        <button class="icon-btn menu-btn" type="button" id="menuToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileNav"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+      <a href="index.html" data-nav="home">首页 <span data-icon="arrowRight"></span></a>
+      <a href="archive.html" data-nav="archive">兽设馆 <span data-icon="arrowRight"></span></a>
+      <a href="gallery.html" data-nav="gallery">灵感画廊 <span data-icon="arrowRight"></span></a>
+      <a href="community.html" data-nav="community">浮岛茶话 <span data-icon="arrowRight"></span></a>
+      <a href="events.html" data-nav="events">兽展日历 <span data-icon="arrowRight"></span></a>
+      <a href="studio.html" data-nav="studio">爪爪工坊 <span data-icon="arrowRight"></span></a>
+      <button class="btn btn-primary" type="button" data-join><span class="js-join-label">加入浮岛</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="page-hero-copy">
+          <nav class="breadcrumbs" aria-label="面包屑导航">
+            <a href="index.html">首页</a><span class="sep">/</span><span class="current">浮岛茶话会</span>
+          </nav>
+          <span class="eyebrow">ISLAND TEA HOUSE · 浮岛茶话会</span>
+          <h1>毛茸茸的日常，<br><span class="text-gradient">总有人愿意接话。</span></h1>
+          <p>分享刚写好的设定、今天遇到的小确幸，或者认真向大家求助。发帖、评论、点赞和投票都会保存在你的浏览器里，像一本只属于你的岛上日记。</p>
+        </div>
+        <div class="page-hero-stats" aria-label="茶话会数据">
+          <div class="hero-stat"><strong>06</strong><span>茶话频道</span></div>
+          <div class="hero-stat"><strong>24h</strong><span>温暖在线</span></div>
+          <div class="hero-stat"><strong>∞</strong><span>待聊话题</span></div>
+        </div>
+        <span class="page-watermark" aria-hidden="true">03</span>
+      </div>
+    </section>
+
+    <section class="section pt-small">
+      <div class="container community-layout">
+        <div class="community-main">
+          <div class="composer-card reveal">
+            <img id="composerAvatar" src="assets/img/char-01.svg" alt="当前头像">
+            <button class="composer-trigger" id="openPostBtn" type="button">分享今天的毛茸茸……</button>
+            <button class="btn btn-primary" id="composerTrigger" type="button"><span data-icon="edit"></span> 发帖</button>
+          </div>
+          <div class="feed-toolbar">
+            <div class="filter-chips" id="feedTabs" role="group" aria-label="按频道筛选帖子"></div>
+            <div class="sort-wrap">
+              <label for="feedSort">排序</label>
+              <select class="select" id="feedSort">
+                <option value="latest">最新发布</option>
+                <option value="hot">最受欢迎</option>
+              </select>
+            </div>
+          </div>
+          <div class="keyword-filter" id="keywordFilter" hidden></div>
+          <div class="post-list" id="postList" aria-live="polite"></div>
+        </div>
+
+        <aside class="community-side" aria-label="茶话会侧栏">
+          <div class="side-card poll-card reveal" id="pollCard"></div>
+          <div class="side-card reveal">
+            <h3>岛民热榜 <span class="en">TRENDING</span></h3>
+            <div class="tag-cloud" id="hotTags"></div>
+          </div>
+          <div class="side-card reveal">
+            <h3>活跃岛民 <span class="en">ACTIVE NOW</span></h3>
+            <div class="member-list" id="activeMembers"></div>
+          </div>
+          <div class="side-card rules-card reveal">
+            <span class="side-kicker">ISLE RULES</span>
+            <h3>浮岛公约</h3>
+            <ul>
+              <li>尊重每一种创作与设定：先问再存，先征得同意再转。</li>
+              <li>可以不喜欢，但别用恶意表达；讨论作品，不攻击创作者。</li>
+              <li>约稿与交易请先确认档期、价格与授权范围。</li>
+              <li>未公开的设定与个人隐私，请不要替别人分享。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="dialog post-dialog" id="postDialog" aria-label="帖子详情与评论">
+    <div class="post-modal" id="postDialogContent"></div>
+  </dialog>
+
+  <dialog class="dialog form-dialog" id="newPostDialog" aria-labelledby="newPostTitleHeading">
+    <button class="modal-close" type="button" data-close-dialog aria-label="关闭发帖窗口"><span data-icon="close"></span></button>
+    <span class="eyebrow">NEW POST · 发布新帖</span>
+    <h2 id="newPostTitleHeading">分享今天的毛茸茸。</h2>
+    <p>不用写得很完美。一个刚想到的设定、一件小小的事，都值得被认真听见。</p>
+    <form id="newPostForm" novalidate>
+      <div class="form-stack">
+        <div>
+          <label class="field-label" for="newPostChannel">发布到哪个频道？</label>
+          <select class="select" id="newPostChannel">
+            <option value="日常">日常 · 生活里的小茸毛</option>
+            <option value="设定分享">设定分享 · 兽设与 OC 故事</option>
+            <option value="约稿">约稿 · 寻找合拍的画师</option>
+            <option value="活动">活动 · 一起玩点什么</option>
+            <option value="求助">求助 · 需要一点建议</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="newPostTitle">标题</label>
+          <input class="input" id="newPostTitle" type="text" maxlength="40" placeholder="给这篇帖子起个让人想点开的标题" autocomplete="off" required>
+        </div>
+        <div>
+          <label class="field-label" for="newPostBody">正文</label>
+          <textarea class="textarea" id="newPostBody" rows="6" maxlength="600" placeholder="慢慢写，我们在听……" required></textarea>
+        </div>
+        <div class="form-note" id="newPostIdentity"></div>
+        <div class="form-row">
+          <span class="char-count" id="newPostCount">0 / 600</span>
+          <button class="btn btn-primary" type="submit"><span data-icon="send"></span> 发布帖子</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="澜屿 LANPAW 首页">
+            <span class="brand-mark"><span data-icon="paw"></span></span>
+            <span class="brand-type"><strong>澜屿</strong><small>LANPAW</small></span>
+          </a>
+          <p>一座为福瑞爱好者建造的蓝白小岛。收藏兽设、分享灵感、认识同频的朋友，把毛茸茸的想象认真养大。</p>
+          <div class="footer-socials">
+            <span class="footer-social">原创兽设</span>
+            <span class="footer-social">同好社区</span>
+            <span class="footer-social">本地存储</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <ul>
+            <li><a href="archive.html">兽设档案馆</a></li>
+            <li><a href="gallery.html">灵感画廊</a></li>
+            <li><a href="community.html">浮岛茶话会</a></li>
+            <li><a href="events.html">兽展日历</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>WORKSHOP</h4>
+          <ul>
+            <li><a href="studio.html">捏兽头像生成器</a></li>
+            <li><a href="studio.html?tool=name">兽名占卜</a></li>
+            <li><a href="studio.html?tool=quiz">兽系人格小测</a></li>
+            <li><a href="gallery.html">作品配色参考</a></li>
+          </ul>
+        </div>
+        <div class="footer-letter">
+          <span class="eyebrow light">BLUE-WHITE RADIO</span>
+          <h3>每两周，寄一封毛茸茸的信。</h3>
+          <p>新兽设、岛上活动与创作灵感，都装进「蓝白电台」慢慢寄给你。</p>
+          <form class="letter-form" id="newsletterForm" novalidate>
+            <input type="email" name="email" placeholder="你的邮箱地址" aria-label="邮箱地址" autocomplete="email">
+            <button type="submit" aria-label="订阅蓝白电台"><span data-icon="send"></span></button>
+          </form>
+          <div class="letter-note">仅作演示：不会真的发送邮件，也不会把邮箱上传到任何服务器。</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span>© 2026 澜屿 LANPAW · 用热爱给想象加上绒毛</span>
+          <span>角色与站内互动为原创虚构内容 · 活动数据来自 FEC·兽展日历 · 互动数据仅保存在本机</span>
+        </div>
+        <a href="#top">回到顶部 <span data-icon="arrowUpRight"></span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

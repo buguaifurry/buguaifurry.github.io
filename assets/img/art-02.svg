@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="云朵午睡指南：蜷在云上熟睡的蓝色小狐狸">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9DD3FF"/><stop offset=".52" stop-color="#DEEFFF"/><stop offset="1" stop-color="#FBFDFF"/></linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B7DEFF"/><stop offset=".4" stop-color="#69A7FA"/><stop offset="1" stop-color="#3B76E1"/></linearGradient>
+    <linearGradient id="tail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8CC3FF"/><stop offset="1" stop-color="#4A86EC"/></linearGradient>
+    <radialGradient id="sun"><stop offset="0" stop-color="#FFF4CE"/><stop offset=".75" stop-color="#FFE5A0"/><stop offset="1" stop-color="#FFE5A0" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="480" height="480" fill="url(#sky)"/>
+  <circle cx="378" cy="96" r="112" fill="url(#sun)" opacity=".8"/>
+  <circle cx="378" cy="96" r="56" fill="#FFF0B8"/>
+  <g transform="translate(96 104) scale(0.78)" fill="#FFFFFF" opacity="0.8">
+    <ellipse cx="0" cy="0" rx="70" ry="28"/><circle cx="-38" cy="-16" r="28"/><circle cx="-6" cy="-32" r="38"/><circle cx="38" cy="-20" r="30"/><circle cx="66" cy="-4" r="20"/>
+  </g><g transform="translate(330 170) scale(0.56)" fill="#FFFFFF" opacity="0.62">
+    <ellipse cx="0" cy="0" rx="70" ry="28"/><circle cx="-38" cy="-16" r="28"/><circle cx="-6" cy="-32" r="38"/><circle cx="38" cy="-20" r="30"/><circle cx="66" cy="-4" r="20"/>
+  </g><g transform="translate(438 258) scale(0.58)" fill="#FFFFFF" opacity="0.55">
+    <ellipse cx="0" cy="0" rx="70" ry="28"/><circle cx="-38" cy="-16" r="28"/><circle cx="-6" cy="-32" r="38"/><circle cx="38" cy="-20" r="30"/><circle cx="66" cy="-4" r="20"/>
+  </g>
+  <path d="M64 55 Q66.52 61.48 73 64 Q66.52 66.52 64 73 Q61.48 66.52 55 64 Q61.48 61.48 64 55Z" fill="#FFFFFF" opacity="0.9"/><path d="M250 65 Q251.96 70.04 257 72 Q251.96 73.96 250 79 Q248.04 73.96 243 72 Q248.04 70.04 250 65Z" fill="#FFFFFF" opacity="0.85"/><path d="M440 148 Q441.68 152.32 446 154 Q441.68 155.68 440 160 Q438.32 155.68 434 154 Q438.32 152.32 440 148Z" fill="#FFFFFF" opacity="0.8"/><path d="M110 205 Q111.4 208.6 115 210 Q111.4 211.4 110 215 Q108.6 211.4 105 210 Q108.6 208.6 110 205Z" fill="#FFFFFF" opacity="0.8"/>
+  <g fill="#B2D8FF" opacity=".55"><circle cx="34" cy="186" r="3"/><circle cx="206" cy="152" r="2.5"/><circle cx="310" cy="228" r="2"/><circle cx="448" cy="352" r="3"/></g>
+  <!-- 远处云层 -->
+  <g transform="translate(66 414) scale(1.2)" fill="#FFFFFF" opacity="0.54">
+    <ellipse cx="0" cy="0" rx="70" ry="28"/><circle cx="-38" cy="-16" r="28"/><circle cx="-6" cy="-32" r="38"/><circle cx="38" cy="-20" r="30"/><circle cx="66" cy="-4" r="20"/>
+  </g><g transform="translate(420 408) scale(1.16)" fill="#FFFFFF" opacity="0.6">
+    <ellipse cx="0" cy="0" rx="70" ry="28"/><circle cx="-38" cy="-16" r="28"/><circle cx="-6" cy="-32" r="38"/><circle cx="38" cy="-20" r="30"/><circle cx="66" cy="-4" r="20"/>
+  </g>
+  <!-- 主云朵 -->
+  <ellipse cx="250" cy="344" rx="150" ry="34" fill="#79B7FF" opacity=".24" filter="url(#soft)"/>
+  <g fill="#F5FBFF"><ellipse cx="90" cy="350" rx="58" ry="32"/><circle cx="112" cy="322" r="38"/><ellipse cx="160" cy="344" rx="64" ry="38"/><circle cx="207" cy="314" r="46"/><ellipse cx="262" cy="340" rx="72" ry="46"/><circle cx="316" cy="313" r="48"/><ellipse cx="368" cy="345" rx="68" ry="38"/><circle cx="394" cy="328" r="34"/></g>
+  <g fill="#D8ECFF" opacity=".8"><path d="M62 370 Q142 394 240 388 Q322 384 422 364 Q352 408 236 410 Q136 408 62 370Z"/></g>
+  <!-- 睡狐：尾巴 -->
+  <path d="M282 300 C350 262 414 284 398 332 C384 370 316 366 286 334 C320 338 354 322 352 304 C350 290 320 288 292 302Z" fill="url(#tail)"/>
+  <path d="M374 300 C394 310 400 326 392 340 C378 348 360 344 348 334 C362 330 372 318 374 300Z" fill="#F4FAFF"/>
+  <!-- 身体 -->
+  <ellipse cx="264" cy="294" rx="102" ry="53" transform="rotate(-9 264 294)" fill="url(#fur)"/>
+  <path d="M182 309 C212 326 274 334 326 310 C300 340 220 346 182 309Z" fill="#D7EDFF" opacity=".8"/>
+  <!-- 头与耳朵 -->
+  <path d="M118 264 L98 210 Q95 200 106 204 L154 228Z" fill="url(#fur)"/><path d="M118 252 L106 220 L138 235Z" fill="#FFD4E4"/>
+  <path d="M162 226 L182 178 Q188 168 194 180 L204 232Z" fill="url(#fur)"/><path d="M173 226 L184 193 L192 230Z" fill="#FFD4E4"/>
+  <ellipse cx="154" cy="270" rx="57" ry="53" fill="url(#fur)"/>
+  <path d="M106 272 C118 278 132 278 142 270 Z" fill="#F8FCFF"/>
+  <path d="M122 282 C138 290 152 288 162 280 C182 286 198 278 204 262 L212 282 C194 300 165 306 144 300Z" fill="#F8FCFF" opacity=".95"/>
+  <path d="M132 230 C138 220 148 214 158 212 C160 204 168 202 174 208 C182 202 192 205 194 214" fill="none" stroke="#C7E5FF" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+  <!-- 睡脸 -->
+  <path d="M126 262 Q136 271 146 262" fill="none" stroke="#163362" stroke-width="4" stroke-linecap="round"/>
+  <path d="M167 261 Q177 270 187 260" fill="none" stroke="#163362" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="116" cy="279" rx="11" ry="6" fill="#FFB7CE" opacity=".7"/><ellipse cx="194" cy="277" rx="11" ry="6" fill="#FFB7CE" opacity=".7"/>
+  <path d="M151 270 C155 267 163 267 167 270 C166 276 162 280 159 282 C156 280 152 276 151 270Z" fill="#153360"/>
+  <path d="M159 282 Q159 288 151 289 M159 282 Q159 288 167 289" fill="none" stroke="#153360" stroke-width="2.5" stroke-linecap="round"/>
+  <g transform="rotate(-8 112 330)" fill="#6BA6F8"><ellipse cx="112" cy="330" rx="13" ry="20"/><ellipse cx="98" cy="313" rx="6" ry="8" transform="rotate(-20 98 313)"/><ellipse cx="112" cy="307" rx="6" ry="8"/><ellipse cx="126" cy="314" rx="6" ry="8" transform="rotate(22 126 314)"/></g>
+  <!-- 星星与睡眠符号 -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="800" fill="#FFFFFF" opacity=".92"><text x="228" y="168" font-size="34" transform="rotate(-8 228 168)">z</text><text x="256" y="140" font-size="25" transform="rotate(-4 256 140)">z</text><text x="278" y="122" font-size="18">z</text></g>
+  <path d="M330 223 Q332.52 229.48 339 232 Q332.52 234.52 330 241 Q327.48 234.52 321 232 Q327.48 229.48 330 223Z" fill="#FFF0B8" opacity="0.95"/><path d="M72 297 Q73.96 302.04 79 304 Q73.96 305.96 72 311 Q70.04 305.96 65 304 Q70.04 302.04 72 297Z" fill="#FFFFFF" opacity="0.9"/><path d="M412 174 Q413.68 178.32 418 180 Q413.68 181.68 412 186 Q410.32 181.68 406 180 Q410.32 178.32 412 174Z" fill="#FFF0B8" opacity="0.8"/>
+  <g fill="#FFFFFF" opacity=".85"><circle cx="262" cy="196" r="3"/><circle cx="304" cy="172" r="2"/><circle cx="52" cy="362" r="3"/><circle cx="430" cy="382" r="3"/></g>
+</svg>

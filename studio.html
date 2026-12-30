@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>爪爪工坊 · 澜屿 LANPAW</title>
+  <meta name="description" content="澜屿 LANPAW 爪爪工坊：实时捏兽头像生成器（可下载 SVG 并保存到本地兽栏）、蓝白兽名占卜、5 道题的兽系人格小测。无需登录，全部在浏览器本地运行。">
+  <meta name="theme-color" content="#2f6bf0">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/official-events.js" defer></script>
+  <script src="assets/js/avatar.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body id="top" data-page="studio">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-blob blob-a"></span>
+    <span class="ambient-blob blob-b"></span>
+    <span class="ambient-blob blob-c"></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="澜屿 LANPAW 首页">
+        <span class="brand-mark"><span data-icon="paw"></span></span>
+        <span class="brand-type"><strong>澜屿</strong><small>LANPAW</small></span>
+      </a>
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="archive.html" data-nav="archive">兽设馆</a>
+        <a href="gallery.html" data-nav="gallery">灵感画廊</a>
+        <a href="community.html" data-nav="community">浮岛茶话</a>
+        <a href="events.html" data-nav="events">兽展日历</a>
+        <a href="studio.html" data-nav="studio">爪爪工坊</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-search-open aria-label="搜索全站" title="搜索全站 (Ctrl + K)"><span data-icon="search"></span></button>
+        <button class="btn btn-primary btn-sm" type="button" data-join><span class="js-join-label">加入浮岛</span></button>
+        <button class="icon-btn menu-btn" type="button" id="menuToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileNav"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+      <a href="index.html" data-nav="home">首页 <span data-icon="arrowRight"></span></a>
+      <a href="archive.html" data-nav="archive">兽设馆 <span data-icon="arrowRight"></span></a>
+      <a href="gallery.html" data-nav="gallery">灵感画廊 <span data-icon="arrowRight"></span></a>
+      <a href="community.html" data-nav="community">浮岛茶话 <span data-icon="arrowRight"></span></a>
+      <a href="events.html" data-nav="events">兽展日历 <span data-icon="arrowRight"></span></a>
+      <a href="studio.html" data-nav="studio">爪爪工坊 <span data-icon="arrowRight"></span></a>
+      <button class="btn btn-primary" type="button" data-join><span class="js-join-label">加入浮岛</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="page-hero-copy">
+          <nav class="breadcrumbs" aria-label="面包屑导航">
+            <a href="index.html">首页</a><span class="sep">/</span><span class="current">爪爪工坊</span>
+          </nav>
+          <span class="eyebrow">PAW STUDIO · 爪爪工坊</span>
+          <h1>你的想象力，<br><span class="text-gradient">在这里长出血肉。</span></h1>
+          <p>捏一只专属的蓝白兽兽，摇一个只属于今天的名字，或者用五道题认识藏在心里的那只小兽。三种小工具都可以无限次重来，全部在浏览器本地运行。</p>
+        </div>
+        <div class="page-hero-stats" aria-label="工坊特点">
+          <div class="hero-stat"><strong>03</strong><span>互动小工具</span></div>
+          <div class="hero-stat"><strong>SVG</strong><span>矢量下载</span></div>
+          <div class="hero-stat"><strong>0</strong><span>云端上传</span></div>
+        </div>
+        <span class="page-watermark" aria-hidden="true">05</span>
+      </div>
+    </section>
+
+    <section class="section pt-small">
+      <div class="container">
+        <div class="studio-tabs" id="studioTabs" role="tablist" aria-label="选择爪爪工坊工具">
+          <button class="studio-tab is-active" id="tabAvatar" type="button" role="tab" data-tool="avatar" aria-selected="true" aria-controls="tool-avatar">
+            <span class="tab-icon"><span data-icon="palette"></span></span>
+            <span><strong>捏一只兽兽</strong><small>实时头像生成器</small></span>
+          </button>
+          <button class="studio-tab" id="tabName" type="button" role="tab" data-tool="name" aria-selected="false" aria-controls="tool-name" tabindex="-1">
+            <span class="tab-icon"><span data-icon="sparkles"></span></span>
+            <span><strong>兽名占卜</strong><small>今日份名字灵感</small></span>
+          </button>
+          <button class="studio-tab" id="tabQuiz" type="button" role="tab" data-tool="quiz" aria-selected="false" aria-controls="tool-quiz" tabindex="-1">
+            <span class="tab-icon"><span data-icon="heart"></span></span>
+            <span><strong>兽系人格小测</strong><small>5 道题认识自己</small></span>
+          </button>
+        </div>
+
+        <section class="tool-panel is-active" id="tool-avatar" data-panel="avatar" role="tabpanel" aria-labelledby="tabAvatar">
+          <div class="avatar-tool-grid">
+            <div class="avatar-preview-panel">
+              <div class="preview-head">
+                <span class="preview-live"><i></i> 实时预览</span>
+                <span>LIVE PREVIEW · SVG</span>
+              </div>
+              <div class="avatar-stage" id="avatarStage" aria-live="polite"></div>
+              <div class="avatar-preview-actions">
+                <button class="btn btn-primary" id="avatarDownload" type="button"><span data-icon="download"></span> 下载 SVG</button>
+                <button class="btn btn-secondary" id="avatarSave" type="button"><span data-icon="bookmark"></span> 保存到兽栏</button>
+                <button class="btn btn-ghost btn-icon" id="avatarRandom" type="button" aria-label="随机生成一只兽兽" title="随机生成一只"><span data-icon="shuffle"></span></button>
+              </div>
+              <div class="avatar-caption">
+                <span id="avatarConfigLabel">正在生成…</span>
+                <span id="avatarSubLabel">柔光背景 · 冰川眼睛</span>
+              </div>
+            </div>
+
+            <div class="avatar-controls">
+              <div class="control-head">
+                <h2>捏一只你的蓝白兽兽</h2>
+                <p>所有细节都实时绘制，下载后可用于头像、设定卡或表情包。颜色、配饰与背景都可以自由搭配。</p>
+              </div>
+              <div class="control-group">
+                <label>01 / 种族</label>
+                <div class="option-grid" id="speciesOptions"></div>
+              </div>
+              <div class="control-group">
+                <label>02 / 主色</label>
+                <div class="swatch-row" id="paletteOptions"></div>
+              </div>
+              <div class="control-group">
+                <label>03 / 眼睛</label>
+                <div class="swatch-row" id="eyeOptions"></div>
+              </div>
+              <div class="control-group">
+                <label>04 / 配饰</label>
+                <div class="chip-options" id="accessoryOptions"></div>
+              </div>
+              <div class="control-group">
+                <label>05 / 背景</label>
+                <div class="chip-options" id="bgOptions"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="herd-section">
+            <div class="herd-head">
+              <h3>我的兽栏 <span id="herdCount">0 只</span></h3>
+              <p>保存在当前浏览器中的小可爱，点击可重新编辑，最多保存 8 只。</p>
+            </div>
+            <div class="herd-grid" id="herdGrid"></div>
+          </div>
+        </section>
+
+        <section class="tool-panel" id="tool-name" data-panel="name" role="tabpanel" aria-labelledby="tabName">
+          <div class="name-tool">
+            <div class="name-intro">
+              <span class="eyebrow light">NAME ORACLE</span>
+              <h2>今天，你叫什么名字？</h2>
+              <p>先选一种今天的心情，再让澜屿的名字占卜替你从月光、云朵、汽水和深海里捞六个名字上来。</p>
+              <div class="vibe-options" id="vibeOptions" role="group" aria-label="选择名字气质"></div>
+              <button class="btn btn-white" id="nameShuffle" type="button"><span data-icon="shuffle"></span> 再摇六个名字</button>
+              <p class="name-luck" id="nameLuck"></p>
+            </div>
+            <div class="name-results-wrap">
+              <div class="name-results-head">
+                <span>来自「<strong id="nameVibeLabel">清冷月光</strong>」的六个名字</span>
+                <span>点右上角复制 · 点底部去捏兽</span>
+              </div>
+              <div class="name-results" id="nameResults"></div>
+              <div class="name-note">名字只是一把钥匙。喜欢的话可以复制下来，用作新 OC 的昵称，或者只是当作今天的一点小灵感。</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tool-panel" id="tool-quiz" data-panel="quiz" role="tabpanel" aria-labelledby="tabQuiz">
+          <div class="quiz-wrap" id="quizWrap">
+            <div class="quiz-start" id="quizStart">
+              <div class="quiz-start-copy">
+                <span class="section-kicker">FURRY PERSONA TEST</span>
+                <h2>如果灵魂有形状，<br>会是哪一只小兽？</h2>
+                <p>5 道关于日常选择的小题，没有标准答案。凭第一直觉选就好，看看你的兽系人格，和岛上哪一位岛民最同频。</p>
+                <div class="quiz-meta">
+                  <span><span data-icon="clock"></span> 约 2 分钟</span>
+                  <span><span data-icon="sparkles"></span> 5 道题</span>
+                  <span><span data-icon="users"></span> 4 种兽系人格</span>
+                </div>
+                <button class="btn btn-primary btn-lg" type="button" data-quiz-start><span data-icon="play"></span> 开始小测</button>
+              </div>
+              <div class="quiz-start-art" aria-hidden="true">
+                <img src="assets/img/char-04.svg" alt="">
+                <span class="art-float af-a">今天也要元气满满</span>
+                <span class="art-float af-b">凭直觉选，别想太多</span>
+              </div>
+            </div>
+            <div class="quiz-play" id="quizPlay" hidden></div>
+            <div class="quiz-result" id="quizResult" hidden></div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="澜屿 LANPAW 首页">
+            <span class="brand-mark"><span data-icon="paw"></span></span>
+            <span class="brand-type"><strong>澜屿</strong><small>LANPAW</small></span>
+          </a>
+          <p>一座为福瑞爱好者建造的蓝白小岛。收藏兽设、分享灵感、认识同频的朋友，把毛茸茸的想象认真养大。</p>
+          <div class="footer-socials">
+            <span class="footer-social">原创兽设</span>
+            <span class="footer-social">同好社区</span>
+            <span class="footer-social">本地存储</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <ul>
+            <li><a href="archive.html">兽设档案馆</a></li>
+            <li><a href="gallery.html">灵感画廊</a></li>
+            <li><a href="community.html">浮岛茶话会</a></li>
+            <li><a href="events.html">兽展日历</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>WORKSHOP</h4>
+          <ul>
+            <li><a href="studio.html">捏兽头像生成器</a></li>
+            <li><a href="studio.html?tool=name">兽名占卜</a></li>
+            <li><a href="studio.html?tool=quiz">兽系人格小测</a></li>
+            <li><a href="gallery.html">作品配色参考</a></li>
+          </ul>
+        </div>
+        <div class="footer-letter">
+          <span class="eyebrow light">BLUE-WHITE RADIO</span>
+          <h3>每两周，寄一封毛茸茸的信。</h3>
+          <p>新兽设、岛上活动与创作灵感，都装进「蓝白电台」慢慢寄给你。</p>
+          <form class="letter-form" id="newsletterForm" novalidate>
+            <input type="email" name="email" placeholder="你的邮箱地址" aria-label="邮箱地址" autocomplete="email">
+            <button type="submit" aria-label="订阅蓝白电台"><span data-icon="send"></span></button>
+          </form>
+          <div class="letter-note">仅作演示：不会真的发送邮件，也不会把邮箱上传到任何服务器。</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span>© 2026 澜屿 LANPAW · 用热爱给想象加上绒毛</span>
+          <span>角色与站内互动为原创虚构内容 · 活动数据来自 FEC·兽展日历 · 互动数据仅保存在本机</span>
+        </div>
+        <a href="#top">回到顶部 <span data-icon="arrowUpRight"></span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

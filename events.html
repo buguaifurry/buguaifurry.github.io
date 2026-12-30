@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>兽聚汇总 · 兽展日历 · 澜屿 LANPAW</title>
+  <meta name="description" content="澜屿 LANPAW 兽展日历，已接入 FEC·兽展日历（furrycons.cn）。收录 2026–2027 年兽展、兽聚、兽装聚会、贩售展会与同好聚会，展示日期、城市、场地与主办方，并实时同步官网近期活动。">
+  <meta name="theme-color" content="#2f6bf0">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/official-events.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body id="top" data-page="events">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-blob blob-a"></span>
+    <span class="ambient-blob blob-b"></span>
+    <span class="ambient-blob blob-c"></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="澜屿 LANPAW 首页">
+        <span class="brand-mark"><span data-icon="paw"></span></span>
+        <span class="brand-type"><strong>澜屿</strong><small>LANPAW</small></span>
+      </a>
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="archive.html" data-nav="archive">兽设馆</a>
+        <a href="gallery.html" data-nav="gallery">灵感画廊</a>
+        <a href="community.html" data-nav="community">浮岛茶话</a>
+        <a href="events.html" data-nav="events">兽展日历</a>
+        <a href="studio.html" data-nav="studio">爪爪工坊</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-search-open aria-label="搜索全站" title="搜索全站 (Ctrl + K)"><span data-icon="search"></span></button>
+        <button class="btn btn-primary btn-sm" type="button" data-join><span class="js-join-label">加入浮岛</span></button>
+        <button class="icon-btn menu-btn" type="button" id="menuToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileNav"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+      <a href="index.html" data-nav="home">首页 <span data-icon="arrowRight"></span></a>
+      <a href="archive.html" data-nav="archive">兽设馆 <span data-icon="arrowRight"></span></a>
+      <a href="gallery.html" data-nav="gallery">灵感画廊 <span data-icon="arrowRight"></span></a>
+      <a href="community.html" data-nav="community">浮岛茶话 <span data-icon="arrowRight"></span></a>
+      <a href="events.html" data-nav="events">兽展日历 <span data-icon="arrowRight"></span></a>
+      <a href="studio.html" data-nav="studio">爪爪工坊 <span data-icon="arrowRight"></span></a>
+      <button class="btn btn-primary" type="button" data-join><span class="js-join-label">加入浮岛</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="page-hero-copy">
+          <nav class="breadcrumbs" aria-label="面包屑导航">
+            <a href="index.html">首页</a><span class="sep">/</span><span class="current">兽展日历</span>
+          </nav>
+          <span class="eyebrow">FEC FURRY CON CALENDAR · 兽展日历</span>
+          <h1><span class="text-gradient">兽聚汇总</span></h1>
+          <p>已接入 <strong>FEC·兽展日历（furrycons.cn）</strong> 的公开活动信息：兽展、兽聚、漫展与同好聚会，都收进同一张蓝白日历。页面会自动同步官网近期活动，时间、地点与变更请以官网及主办方公告为准。</p>
+        </div>
+        <div class="countdown-card" id="countdownCard">
+          <span class="countdown-kicker">NEXT EVENT · 距开始日</span>
+          <h3 id="countdownTitle">正在读取 FEC 兽展日历…</h3>
+          <div class="countdown-timer" id="countdownTimer" role="timer" aria-label="下一场活动倒计时">
+            <div class="countdown-unit" data-unit="days"><strong>00</strong><span>天</span></div>
+            <div class="countdown-unit" data-unit="hours"><strong>00</strong><span>时</span></div>
+            <div class="countdown-unit" data-unit="mins"><strong>00</strong><span>分</span></div>
+            <div class="countdown-unit" data-unit="secs"><strong>00</strong><span>秒</span></div>
+          </div>
+          <p class="countdown-meta" id="countdownMeta">数据来自 FEC·兽展日历</p>
+          <button class="btn" id="countdownBtn" type="button"><span data-icon="calendar"></span> 查看下一场详情</button>
+        </div>
+        <span class="page-watermark" aria-hidden="true">04</span>
+      </div>
+    </section>
+
+    <section class="section official-source-section">
+      <div class="container">
+        <div class="official-source-bar reveal">
+          <div class="official-source-main">
+            <span class="official-source-mark" aria-hidden="true">FEC</span>
+            <div>
+              <strong>官方活动信息由 <a href="https://www.furrycons.cn/" target="_blank" rel="noopener noreferrer">FEC·兽展日历</a> 提供</strong>
+              <p>聚合展示官网公开的兽展与兽聚信息，不提供官方报名或售票；活动海报与最终解释权归各主办方所有。</p>
+            </div>
+          </div>
+          <div class="official-sync-tools">
+            <span class="official-sync-badge is-loading" data-official-sync-badge><i></i><span data-official-sync-text>正在连接官网…</span></span>
+            <span class="official-sync-time" id="officialSyncTime">正在获取官网近期活动…</span>
+            <button class="btn btn-secondary btn-sm" id="officialRefreshBtn" type="button"><span data-icon="refresh"></span> 立即刷新</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section official-events-section">
+      <div class="container events-layout">
+        <div class="events-main">
+          <div id="featuredEvent"></div>
+
+          <div class="events-toolbar">
+            <div class="events-toolbar-title">
+              <h2>全部活动</h2>
+              <p class="events-count" id="officialCount" aria-live="polite">正在整理官网活动…</p>
+            </div>
+            <button class="btn btn-secondary btn-sm schedule-toggle" id="scheduleToggleBtn" type="button" aria-expanded="true" aria-controls="schedulePanel">
+              <span data-icon="chevronUp"></span><span id="scheduleToggleLabel">收起</span>
+            </button>
+          </div>
+
+          <div class="schedule-panel" id="schedulePanel">
+            <div class="filter-chips schedule-scope" id="officialScope" role="group" aria-label="按时间范围筛选活动"></div>
+            <div class="official-toolbar">
+              <div class="search-field">
+                <span data-icon="search"></span>
+                <input class="input" id="officialSearch" type="search" placeholder="搜索活动、城市、场地或主办方…" aria-label="搜索官方活动" autocomplete="off">
+              </div>
+              <div class="sort-wrap">
+                <label for="officialType">活动类型</label>
+                <select class="select" id="officialType">
+                  <option value="all">全部类型</option>
+                </select>
+              </div>
+            </div>
+            <div class="official-list-note">
+              <span>按开始日期排序</span>
+              <span>近期活动实时更新，其余来自随站官网快照</span>
+            </div>
+
+            <div class="event-list" id="eventList" aria-live="polite"></div>
+
+            <div class="empty-state" id="officialEmpty" hidden>
+              <span data-icon="search"></span>
+              <strong>没有找到符合条件的官方活动</strong>
+              换个关键词或筛选条件试试，或者到 <a href="https://www.furrycons.cn/" target="_blank" rel="noopener noreferrer" style="color:var(--blue-700);font-weight:700">FEC·兽展日历官网</a> 查看完整列表。
+              <div style="margin-top:12px"><button class="btn btn-secondary btn-sm" id="officialResetFilters" type="button">清空筛选条件</button></div>
+            </div>
+            <div class="official-more-wrap">
+              <button class="btn btn-secondary" id="officialMoreBtn" type="button" hidden></button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="events-side" aria-label="兽展日历与数据说明">
+          <div class="side-card calendar-card reveal">
+            <div class="calendar-head">
+              <div>
+                <span class="side-kicker">FEC CALENDAR</span>
+                <h3 id="calendarTitle">2026年12月</h3>
+              </div>
+              <div class="calendar-nav">
+                <button class="icon-btn" type="button" data-cal-prev aria-label="上个月"><span data-icon="chevronLeft"></span></button>
+                <button class="icon-btn" type="button" data-cal-next aria-label="下个月"><span data-icon="chevronRight"></span></button>
+              </div>
+            </div>
+            <div class="calendar-weekdays" aria-hidden="true">
+              <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+            </div>
+            <div class="calendar-grid" id="calendarGrid"></div>
+            <div class="calendar-legend">
+              <span><i></i> 有活动</span>
+              <span><i class="many"></i> 多场活动</span>
+              <span><i class="today"></i> 今天</span>
+            </div>
+            <div class="calendar-detail" id="calendarDetail" aria-live="polite">点击带圆点的日期，查看当天的兽展与兽聚。</div>
+          </div>
+
+          <div class="side-card tips-card reveal">
+            <span class="side-kicker">BEFORE YOU GO</span>
+            <h3>第一次参加兽展？记住这三件事</h3>
+            <ul class="tips-list">
+              <li><span class="tips-num">1</span><p><strong>先看官网最新公告。</strong>日期、场地、票务与嘉宾可能调整，出行前请再次确认。</p></li>
+              <li><span class="tips-num">2</span><p><strong>提前规划住宿与交通。</strong>多日活动的酒店房型、入场时间与活动安排以主办方为准。</p></li>
+              <li><span class="tips-num">3</span><p><strong>尊重活动规则与边界。</strong>拍照、合影或触摸他人兽装前，先询问对方意愿。</p></li>
+            </ul>
+          </div>
+
+          <div class="side-card album-card official-about-card reveal">
+            <h3>关于 FEC·兽展日历 <span class="en">SOURCE</span></h3>
+            <p>FEC·兽展日历由 FurryConsChina 维护，长期收录华语地区的兽展、兽聚与相关活动信息。</p>
+            <p>本页是第三方信息聚合，只展示官网公开内容；报名、购票及活动变更请以官网与主办方公告为准。</p>
+            <div class="official-source-links">
+              <a href="https://www.furrycons.cn/" target="_blank" rel="noopener noreferrer">访问官网 <span data-icon="arrowUpRight"></span></a>
+              <a href="https://docs.furrycons.cn/docs" target="_blank" rel="noopener noreferrer">开放 API 文档 <span data-icon="arrowUpRight"></span></a>
+            </div>
+            <p class="official-card-note">活动海报图源为 FEC·兽展日历，版权归各主办方所有；海报缺失时会显示站内装饰插画。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="dialog event-dialog" id="eventDialog" aria-label="活动详情">
+    <div class="event-detail" id="eventDialogContent"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="澜屿 LANPAW 首页">
+            <span class="brand-mark"><span data-icon="paw"></span></span>
+            <span class="brand-type"><strong>澜屿</strong><small>LANPAW</small></span>
+          </a>
+          <p>一座为福瑞爱好者建造的蓝白小岛。收藏兽设、分享灵感、认识同频的朋友，把毛茸茸的想象认真养大。</p>
+          <div class="footer-socials">
+            <span class="footer-social">原创兽设</span>
+            <span class="footer-social">同好社区</span>
+            <span class="footer-social">本地存储</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>EXPLORE</h4>
+          <ul>
+            <li><a href="archive.html">兽设档案馆</a></li>
+            <li><a href="gallery.html">灵感画廊</a></li>
+            <li><a href="community.html">浮岛茶话会</a></li>
+            <li><a href="events.html">兽展日历</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>WORKSHOP</h4>
+          <ul>
+            <li><a href="studio.html">捏兽头像生成器</a></li>
+            <li><a href="studio.html?tool=name">兽名占卜</a></li>
+            <li><a href="studio.html?tool=quiz">兽系人格小测</a></li>
+            <li><a href="gallery.html">作品配色参考</a></li>
+          </ul>
+        </div>
+        <div class="footer-letter">
+          <span class="eyebrow light">BLUE-WHITE RADIO</span>
+          <h3>每两周，寄一封毛茸茸的信。</h3>
+          <p>新兽设、岛上活动与创作灵感，都装进「蓝白电台」慢慢寄给你。</p>
+          <form class="letter-form" id="newsletterForm" novalidate>
+            <input type="email" name="email" placeholder="你的邮箱地址" aria-label="邮箱地址" autocomplete="email">
+            <button type="submit" aria-label="订阅蓝白电台"><span data-icon="send"></span></button>
+          </form>
+          <div class="letter-note">仅作演示：不会真的发送邮件，也不会把邮箱上传到任何服务器。</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span>© 2026 澜屿 LANPAW · 用热爱给想象加上绒毛</span>
+          <span>角色与站内互动为原创虚构内容 · 活动数据来自 FEC·兽展日历 · 互动数据仅保存在本机</span>
+        </div>
+        <a href="#top">回到顶部 <span data-icon="arrowUpRight"></span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

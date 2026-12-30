@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 560" role="img" aria-label="蓝莓味月亮：蓝色小猫抱着弯月，周围漂浮着蓝莓">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#CBCBFF"/><stop offset=".55" stop-color="#E8EEFF"/><stop offset="1" stop-color="#FAFCFF"/></linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF8DB"/><stop offset=".65" stop-color="#FFE7A6"/><stop offset="1" stop-color="#FFD37A"/></linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9DD8FF"/><stop offset=".45" stop-color="#5C98F8"/><stop offset="1" stop-color="#3C6CDF"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#FFF2C4" stop-opacity=".8"/><stop offset="1" stop-color="#FFF2C4" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="440" height="560" fill="url(#bg)"/>
+  <circle cx="220" cy="268" r="220" fill="url(#glow)" opacity=".7"/>
+  <circle cx="220" cy="268" r="194" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 12" stroke-linecap="round" opacity=".75"/>
+  <circle cx="68" cy="96" r="116" fill="#FFFFFF" opacity=".22"/><circle cx="384" cy="470" r="150" fill="#B3B7FF" opacity=".25"/>
+  <path d="M72 140 Q74.24 145.76 80 148 Q74.24 150.24 72 156 Q69.76 150.24 64 148 Q69.76 145.76 72 140Z" fill="#FFFFFF" opacity="0.95"/><path d="M370 95 Q371.96 100.04 377 102 Q371.96 103.96 370 109 Q368.04 103.96 363 102 Q368.04 100.04 370 95Z" fill="#FFFFFF" opacity="0.95"/><path d="M386 259 Q387.4 262.6 391 264 Q387.4 265.4 386 269 Q384.6 265.4 381 264 Q384.6 262.6 386 259Z" fill="#FFFFFF" opacity="0.85"/><path d="M90 352 Q91.68 356.32 96 358 Q91.68 359.68 90 364 Q88.32 359.68 84 358 Q88.32 356.32 90 352Z" fill="#FFFFFF" opacity="0.85"/><path d="M342 438 Q344.24 443.76 350 446 Q344.24 448.24 342 454 Q339.76 448.24 334 446 Q339.76 443.76 342 438Z" fill="#FFFFFF" opacity="0.9"/>
+  <g fill="#FFFFFF" opacity=".75"><circle cx="48" cy="74" r="3"/><circle cx="142" cy="58" r="2"/><circle cx="300" cy="70" r="2.5"/><circle cx="400" cy="180" r="2"/><circle cx="54" cy="282" r="2.5"/><circle cx="34" cy="462" r="3"/></g>
+  <!-- 弯月 -->
+  <circle cx="244" cy="284" r="150" fill="#FFE5A6" opacity=".28" filter="url(#blur)"/>
+  <path d="M324 132 C236 122 154 186 150 278 C146 364 204 430 286 432 C322 432 356 420 382 398 C340 406 286 386 258 342 C226 292 238 226 280 184 C296 168 314 152 324 132Z" fill="url(#moon)"/>
+  <path d="M316 144 C238 136 168 194 164 278 C162 344 200 398 260 418 C206 390 176 330 180 272 C186 200 242 154 316 144Z" fill="#FFFFFF" opacity=".55"/>
+  <g fill="#F4C970" opacity=".45"><circle cx="210" cy="214" r="4"/><circle cx="180" cy="300" r="6"/><circle cx="232" cy="386" r="5"/><circle cx="326" cy="376" r="3"/></g>
+  <!-- 小猫坐在月亮上 -->
+  <g transform="translate(228 300)">
+    <!-- 尾巴 -->
+    <path d="M58 36 C112 26 144 56 128 90 C112 114 70 96 60 72 C82 80 104 74 104 60 C104 48 82 44 60 50Z" fill="url(#fur)"/>
+    <path d="M116 86 C128 86 136 82 140 76 C140 90 130 100 118 102 C124 96 124 90 116 86Z" fill="#F6FBFF"/>
+    <!-- 身体 -->
+    <ellipse cx="18" cy="46" rx="48" ry="57" transform="rotate(-4 18 46)" fill="url(#fur)"/>
+    <path d="M-8 70 C2 94 32 100 48 80 C36 86 10 84 -8 70Z" fill="#F6FBFF" opacity=".9"/>
+    <!-- 耳朵 -->
+    <path d="M-42 -26 L-55 -76 Q-57 -86 -48 -81 L-14 -56Z" fill="url(#fur)"/><path d="M-42 -38 L-49 -68 L-27 -52Z" fill="#FFD3E3"/>
+    <path d="M-10 -54 L8 -96 Q13 -105 18 -95 L32 -46Z" fill="url(#fur)"/><path d="M2 -52 L12 -82 L22 -50Z" fill="#FFD3E3"/>
+    <!-- 头 -->
+    <ellipse cx="0" cy="0" rx="55" ry="51" fill="url(#fur)"/>
+    <path d="M-30 -24 C-24 -40 -4 -48 14 -40 C22 -48 38 -42 42 -28 C28 -36 14 -30 4 -20 C-6 -32 -18 -34 -30 -24Z" fill="#A9DCFF"/>
+    <path d="M0 -24 L7 -13 L0 -2 L-7 -13Z" fill="#F8FCFF" opacity=".9"/>
+    <!-- 表情 -->
+    <ellipse cx="-22" cy="8" rx="13" ry="16" fill="#112A56"/><ellipse cx="-22" cy="11" rx="9" ry="12" fill="#58C5FF"/><ellipse cx="-22" cy="13" rx="5" ry="9" fill="#0A1D3F"/><circle cx="-27" cy="3" r="4.5" fill="#FFFFFF"/><circle cx="-17" cy="16" r="2" fill="#FFFFFF" opacity=".8"/>
+    <ellipse cx="24" cy="8" rx="13" ry="16" fill="#112A56"/><ellipse cx="24" cy="11" rx="9" ry="12" fill="#58C5FF"/><ellipse cx="24" cy="13" rx="5" ry="9" fill="#0A1D3F"/><circle cx="19" cy="3" r="4.5" fill="#FFFFFF"/><circle cx="29" cy="16" r="2" fill="#FFFFFF" opacity=".8"/>
+    <ellipse cx="-38" cy="27" rx="10" ry="5" fill="#FFB5CC" opacity=".75"/><ellipse cx="38" cy="27" rx="10" ry="5" fill="#FFB5CC" opacity=".75"/>
+    <path d="M-18 24 C-24 18 -8 17 -2 23 C4 17 20 18 18 24 C22 36 10 47 0 48 C-10 47 -22 36 -18 24Z" fill="#FBFEFF"/>
+    <path d="M-6 24 C-3 22 3 22 6 24 C5 29 3 32 0 34 C-3 32 -5 29 -6 24Z" fill="#15325F"/>
+    <path d="M0 34 Q0 40 -7 40 M0 34 Q0 40 7 40" fill="none" stroke="#15325F" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- 抱着的星星 -->
+    <g transform="translate(58 26) rotate(12)"><path d="M0 -20 Q5.6 -5.6 20 0 Q5.6 5.6 0 20 Q-5.6 5.6 -20 0 Q-5.6 -5.6 0 -20Z" fill="#FFF2B8" opacity="1"/><circle r="9" fill="#FFE08A" opacity=".5"/></g>
+    <path d="M36 36 C48 30 56 30 64 34 C58 42 50 46 40 46Z" fill="#5C98F8"/>
+  </g>
+  <g transform="translate(84 206) scale(1.05)"><circle r="17" fill="#6F8FEB"/><circle cx="-5" cy="-6" r="5" fill="#BBD0FF" opacity=".8"/><path d="M-7 -16 L0 -11 L7 -16 M0 -11 L0 -20" fill="none" stroke="#3C5BC2" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(360 210) scale(0.78)"><circle r="17" fill="#6F8FEB"/><circle cx="-5" cy="-6" r="5" fill="#BBD0FF" opacity=".8"/><path d="M-7 -16 L0 -11 L7 -16 M0 -11 L0 -20" fill="none" stroke="#3C5BC2" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(94 450) scale(0.86)"><circle r="17" fill="#6F8FEB"/><circle cx="-5" cy="-6" r="5" fill="#BBD0FF" opacity=".8"/><path d="M-7 -16 L0 -11 L7 -16 M0 -11 L0 -20" fill="none" stroke="#3C5BC2" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(360 478) scale(1.1)"><circle r="17" fill="#6F8FEB"/><circle cx="-5" cy="-6" r="5" fill="#BBD0FF" opacity=".8"/><path d="M-7 -16 L0 -11 L7 -16 M0 -11 L0 -20" fill="none" stroke="#3C5BC2" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(148 102) scale(0.62)"><circle r="17" fill="#6F8FEB"/><circle cx="-5" cy="-6" r="5" fill="#BBD0FF" opacity=".8"/><path d="M-7 -16 L0 -11 L7 -16 M0 -11 L0 -20" fill="none" stroke="#3C5BC2" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(318 54) scale(0.58)"><circle r="17" fill="#6F8FEB"/><circle cx="-5" cy="-6" r="5" fill="#BBD0FF" opacity=".8"/><path d="M-7 -16 L0 -11 L7 -16 M0 -11 L0 -20" fill="none" stroke="#3C5BC2" stroke-width="3" stroke-linecap="round"/></g>
+  <g fill="#5B7BD6" opacity=".45"><circle cx="116" cy="310" r="4"/><circle cx="330" cy="338" r="5"/><circle cx="284" cy="516" r="4"/><circle cx="146" cy="182" r="3"/></g>
+  <text x="220" y="536" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="5" fill="#5471B5" opacity=".72">BLUEBERRY MOON · 蓝莓味月亮</text>
+</svg>
